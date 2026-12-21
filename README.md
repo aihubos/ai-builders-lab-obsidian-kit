@@ -32,6 +32,7 @@ AI Builders Lab/
 | `vault-template/000_Inbox/김옵시 시작 가이드.md` | 김옵시의 역할 6가지와 원칙 |
 | `vault-template/000_Inbox/LLM Wiki 입문 - Ingest와 Lint 쉽게 이해하기.md` | Ingest·Lint를 도서관 비유로 설명, 5분 첫 실습 |
 | `vault-template/000_Inbox/assets/kim-obsi-intro.png` | 김옵시 소개 인포그래픽 |
+| `vault-template/000_Inbox/assets/kim-obsi-onboarding-flow.png` | 김옵시 8단계 전체 온보딩 플로우 화이트보드 두들 인포그래픽 |
 | `vault-template/000_Inbox/assets/llm-wiki-ingest-vs-lint.png` | LLM Wiki 도서관: 인제스트 vs 린트 인포그래픽 |
 | `vault-template/000_Inbox/assets/llm-wiki-architecture.png` | LLM Wiki 전체 구조 화이트보드 도식 인포그래픽 |
 | `vault-template/100_Projects/_폴더안내.md` | Projects 설명 |
